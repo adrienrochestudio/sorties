@@ -1,11 +1,11 @@
 {
 "genere": "2026-11-29",
 "stats": {
-"horaire": 148,
-"retenu": 2083,
 "rejet": 1366,
-"hors_zone": 689,
+"retenu": 2083,
+"hors_zone": 687,
 "hors_horizon": 186,
+"horaire": 148,
 "trop_cher": 141,
 "hors_paris_semaine": 6
 },
@@ -73,6 +73,20 @@
 "r": "https://lepianovache.com/?utm_source=que-faire-a-paris&utm_medium=evenement&utm_campaign=permanent&utm_content=reserver-haut-lundi#reserver"
 },
 {
+"id": "468127484cc1",
+"t": "Mario Canonge et Michel Zenino – DUO JAZZ",
+"d": "mer 02/12 18:00",
+"l": "Le Baiser Salé (1e)",
+"p": "15 €",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 16,
+"u": "https://www.paris.fr/evenements/mario-canonge-et-michel-zenino-duo-jazz-115810",
+"r": "https://www.lebaisersale.com/fr/agenda?tag=21"
+},
+{
 "id": "50e3e71d16e5",
 "t": "Jam Session Jazz au 38Riv, animée par Solène Cairoli",
 "d": "mer 02/12 22:00",
@@ -99,19 +113,6 @@
 "sc": 18,
 "u": "https://www.paris.fr/evenements/cycle-ia-democraties-et-milieu-informationnel-103234",
 "r": "https://billetterie.theatredelaconcorde.paris/selection/event/date?productId=10229949112708"
-},
-{
-"id": "7587c1392673",
-"t": "À l’œuvre : Mariam The Believer",
-"d": "jeu 03/12 18:00",
-"l": "Institut Suédois (3e)",
-"p": "gratuit",
-"th": [
-"concert"
-],
-"sc": 16,
-"u": "https://www.paris.fr/evenements/a-l-oeuvre-mariam-the-believer-126336",
-"r": "https://paris.si.se/agenda/a-loeuvre-mariam-the-believer/"
 },
 {
 "id": "727f83bda4e0",
@@ -155,20 +156,6 @@
 "u": "https://www.paris.fr/evenements/cezanne-le-regard-en-feu-125106"
 },
 {
-"id": "8ab6ae216f7b",
-"t": "Ouvrons les écoutilles ! - Four-Eight Sound - Vincent Meurisse alias Kent Riss",
-"d": "ven 04/12 18:30",
-"l": "La Pop (19e)",
-"p": "15 €",
-"th": [
-"autre"
-],
-"sc": 5,
-"u": "https://www.paris.fr/evenements/ouvrons-les-ecoutilles-four-eight-sound-vincent-meurisse-alias-kent-riss-118203",
-"r": "https://2ewt66ry.mapado.com/event/787496-ouvrons-les-ecoutilles-four-eight-sound?eventDate=2994407",
-"dec": 1
-},
-{
 "id": "6d2e86c1be0a",
 "t": "Opéra passion",
 "d": "ven 04/12 19:00",
@@ -194,6 +181,19 @@
 ],
 "sc": 20,
 "u": "https://www.paris.fr/evenements/visions-d-avant-garde-les-pionnieres-de-l-experimentation-cinematographique-cine-concert-d-olivier-longre-118503"
+},
+{
+"id": "e01131e553b8",
+"t": "Wait a minute",
+"d": "sam 05/12 15:00",
+"l": "La Scène du Canal (10e)",
+"p": "9.2 €",
+"th": [
+"danse"
+],
+"sc": 5,
+"u": "https://www.paris.fr/evenements/wait-a-minute-128111",
+"dec": 1
 },
 {
 "id": "5596125e26f5",
@@ -337,16 +337,16 @@
 "ant": "ouverte"
 },
 {
-"id": "f4ea8c20ab6c",
+"id": "a4b01f8950a3",
 "t": "Noir de Soul",
-"d": "jeu 10/12 20:00",
+"d": "jeu 10/12 21:00",
 "l": "Le Baiser Salé (1e)",
-"p": "10 €",
+"p": "12 €",
 "th": [
 "concert"
 ],
 "sc": 18,
-"u": "https://www.paris.fr/evenements/noir-de-soul-128133"
+"u": "https://www.paris.fr/evenements/noir-de-soul-128123"
 },
 {
 "id": "3452226fc30e",
@@ -363,33 +363,6 @@
 "r": "https://38riv.com/concerts?search=CNSMDP&category=All&easepick_start_date_max=&easepick_start_date_min=now%20-3%20hours&easepick_end_date_min=now%20-3%20hours"
 },
 {
-"id": "6cc98d4d0e29",
-"t": "Formation : éloquence",
-"d": "ven 11/12 18:00",
-"l": "Maison de la Vie Associative et Citoyenne du 11e arrondissement (11e)",
-"p": "gratuit",
-"th": [
-"autre"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/formation-eloquence-126871",
-"dec": 1
-},
-{
-"id": "3a485e96f88e",
-"t": "Rencontre avec Estelle-Sarah Bulle",
-"d": "ven 11/12 18:00",
-"l": "Bibliothèque Maryse Condé (20e)",
-"p": "gratuit",
-"th": [
-"litterature",
-"talk"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/rencontre-avec-estelle-sarah-bulle-127684",
-"dec": 1
-},
-{
 "id": "114aaae1c845",
 "t": "Laura Buenrostro Latin jazz",
 "d": "ven 11/12 20:00",
@@ -401,6 +374,33 @@
 ],
 "sc": 19,
 "u": "https://www.paris.fr/evenements/laura-buenrostro-latin-jazz-126470"
+},
+{
+"id": "6a8cd63c24b2",
+"t": "Arène des lettres",
+"d": "sam 12/12 10:00",
+"l": "Bibliothèque Mohammed Arkoun (5e)",
+"p": "gratuit",
+"th": [
+"litterature"
+],
+"sc": 4,
+"u": "https://www.paris.fr/evenements/arene-des-lettres-127476",
+"dec": 1
+},
+{
+"id": "e9bb516d31b7",
+"t": "Café culturel - spécial Prix des lectrices et des lecteurs 2027",
+"d": "sam 12/12 13:30",
+"l": "Bibliothèque Aimé Césaire (14e)",
+"p": "gratuit",
+"th": [
+"litterature",
+"marche-degustation"
+],
+"sc": 4,
+"u": "https://www.paris.fr/evenements/cafe-culturel-special-prix-des-lecteur-rices-2026-128230",
+"dec": 1
 },
 {
 "id": "9ce39c618006",
@@ -418,20 +418,6 @@
 "dec": 1
 },
 {
-"id": "eee0d3312e93",
-"t": "Contes du Vietnam : C'était le début",
-"d": "sam 12/12 15:00",
-"l": "Bibliothèque Assia Djebar (20e)",
-"p": "gratuit",
-"th": [
-"theatre"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/contes-du-vietnam-c-etait-le-debut-124387",
-"r": "https://www.paris.fr/lieux/bibliotheque-assia-djebar-19114",
-"dec": 1
-},
-{
 "id": "30d6eecadf61",
 "t": "L’art de la nuance",
 "d": "dim 13/12 10:00",
@@ -444,6 +430,19 @@
 "sc": 14,
 "u": "https://www.paris.fr/evenements/copie-de-je-cherche-les-notes-qui-s-aiment-wolfgang-amadeus-mozart-113767",
 "r": "https://www.chatelet.com/programmation/26-27/lart-de-la-nuance/"
+},
+{
+"id": "b68e1a394bd8",
+"t": "Témoigner contre l’oubli",
+"d": "dim 13/12 10:00",
+"l": "Mémorial de la Shoah (4e)",
+"p": "gratuit",
+"th": [
+"autre"
+],
+"sc": 4,
+"u": "https://www.paris.fr/evenements/temoigner-contre-l-oubli-117422",
+"dec": 1
 },
 {
 "id": "a3f18ffb8bd9",
@@ -560,6 +559,19 @@
 "r": "https://www.helloasso.com/associations/compagnie-prismatique/evenements/piano-drag-5"
 },
 {
+"id": "0d2a31b88732",
+"t": "Formation : éloquence",
+"d": "jeu 17/12 18:00",
+"l": "Maison de la Vie Associative et Citoyenne du 11e arrondissement (11e)",
+"p": "gratuit",
+"th": [
+"autre"
+],
+"sc": 4,
+"u": "https://www.paris.fr/evenements/formation-eloquence-126871",
+"dec": 1
+},
+{
 "id": "57813104da21",
 "t": "BÉATRICE CIVATON - “FLORAISON”",
 "d": "jeu 17/12 20:00",
@@ -624,20 +636,6 @@
 ],
 "sc": 18,
 "u": "https://www.paris.fr/evenements/jazz-de-noel-127896"
-},
-{
-"id": "32d7ab8cee0a",
-"t": "Café littéraire \"club des Couronnes\"",
-"d": "sam 19/12 14:30",
-"l": "Bibliothèque Naguib Mahfouz (20e)",
-"p": "gratuit",
-"th": [
-"techno",
-"litterature"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/cafe-litteraire-club-des-couronnes-110044",
-"dec": 1
 },
 {
 "id": "3f4002c1240f",
@@ -705,30 +703,30 @@
 "dec": 1
 },
 {
-"id": "c82ae9ca2f60",
-"t": "Mario Canonge et Michel Zenino – DUO JAZZ",
-"d": "mer 23/12 18:00",
-"l": "Le Baiser Salé (1e)",
-"p": "15 €",
+"id": "75bc9a4113d2",
+"t": "Jam Session Funk au 38Riv, animée par Pierre Gibbe",
+"d": "mar 22/12 22:00",
+"l": "38Riv (4e)",
+"p": "9 €",
 "th": [
 "jazz",
 "concert"
 ],
-"sc": 16,
-"u": "https://www.paris.fr/evenements/mario-canonge-et-michel-zenino-duo-jazz-115810",
-"r": "https://www.lebaisersale.com/fr/agenda?tag=21"
+"sc": 13,
+"u": "https://www.paris.fr/evenements/jam-session-funk-au-38riv-animee-par-pierre-gibbe-80899",
+"r": "https://38riv.com/concerts?search=pierre%20gibbe&category=39"
 },
 {
-"id": "77b1a7583222",
-"t": "Victor Demange Trio",
-"d": "mer 23/12 19:30",
-"l": "Le Melville (8e)",
-"p": "10 €",
+"id": "19d6eebf3e3c",
+"t": "PERSEPHONE 4TET",
+"d": "mer 23/12 21:00",
+"l": "Le Baiser Salé (1e)",
+"p": "12 €",
 "th": [
 "concert"
 ],
-"sc": 13,
-"u": "https://www.paris.fr/evenements/victor-demange-trio-126568"
+"sc": 16,
+"u": "https://www.paris.fr/evenements/persephone-4tet-128122"
 },
 {
 "id": "4e62c72581e9",
@@ -795,6 +793,20 @@
 "u": "http://www.newmorning.com/20261231-8026-le-grand-reveillon-du-nouvel-an.html"
 },
 {
+"id": "7c584ac5ac25",
+"t": "Ella Rabeson & Joyride trio, Jazz vocal au 38Riv Jazz Club",
+"d": "ven 01/01 18:30",
+"l": "38Riv Jazz Club (4e)",
+"p": "27 €",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 10,
+"u": "https://www.paris.fr/evenements/ella-rabeson-joyride-trio-jazz-vocal-au-38riv-jazz-club-127470",
+"r": "https://38riv.com/concerts/ella-rabeson-joyride-trio"
+},
+{
 "id": "a8db16ed37e4",
 "t": "Le temps des histoires",
 "d": "sam 02/01 09:30",
@@ -806,20 +818,6 @@
 "sc": 4,
 "u": "https://www.paris.fr/evenements/le-temps-des-histoires-118230",
 "dec": 1
-},
-{
-"id": "b781cb9a4f95",
-"t": "Fabien Mary Quintet - Autour de Jimmy Heath au 38Riv Jazz Clu",
-"d": "sam 02/01 18:30",
-"l": "38Riv Jazz Club (4e)",
-"p": "27 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 10,
-"u": "https://www.paris.fr/evenements/fabien-mary-quintet-autour-de-jimmy-heath-au-38riv-jazz-clu-126850",
-"r": "https://38riv.com/concerts/fabien-mary-quintet"
 },
 {
 "id": "5819abab0a09",
@@ -856,6 +854,19 @@
 "r": "https://paris.si.se/agenda/a-loeuvre-erik-gardefors-grift/"
 },
 {
+"id": "9e25a8f0b79f",
+"t": "Apéro citoyen",
+"d": "jeu 07/01 18:00",
+"l": "Maison de la Vie Associative et Citoyenne du 11e arrondissement (11e)",
+"p": "gratuit",
+"th": [
+"autre"
+],
+"sc": 4,
+"u": "https://www.paris.fr/evenements/apero-citoyen-103173",
+"dec": 1
+},
+{
 "id": "d9ba7713e772",
 "t": "BRANDEE YOUNGER TRIO",
 "d": "ven 08/01 00:00",
@@ -881,19 +892,6 @@
 "sc": 16,
 "u": "https://www.paris.fr/evenements/les-parapluies-de-cherbourg-en-concert-au-38riv-jazz-club-127595",
 "r": "https://38riv.com/concerts/les-parapluies-de-cherbourg"
-},
-{
-"id": "d2365b30d520",
-"t": "Rencontre autour de Brutus, chien plein d’espoir",
-"d": "dim 10/01 13:00",
-"l": "Librairie Flarne (9e)",
-"p": "gratuit",
-"th": [
-"talk"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/rencontre-autour-de-brutus-chien-plein-d-espoir-126351",
-"dec": 1
 },
 {
 "id": "8c7a69c40a50",
@@ -944,30 +942,31 @@
 "u": "http://www.newmorning.com/20270113-8037-autumn-.html"
 },
 {
-"id": "34b4072ca6e4",
-"t": "Trio Agulhon / Beuf / Imbert – Tribute to Sonny Rollins",
-"d": "ven 15/01 18:00",
+"id": "a541ecece7d2",
+"t": "Café littéraire - \"Club des Couronnes\"",
+"d": "sam 16/01 14:30",
+"l": "Bibliothèque Naguib Mahfouz (20e)",
+"p": "gratuit",
+"th": [
+"techno",
+"litterature"
+],
+"sc": 4,
+"u": "https://www.paris.fr/evenements/cafe-litteraire-club-des-couronnes-125591",
+"r": "bibliotheque.naguib-mahfouz@paris.fr",
+"dec": 1
+},
+{
+"id": "3388fed72f4a",
+"t": "Pablo Murgier Padzera Trio",
+"d": "sam 16/01 18:30",
 "l": "Le Baiser Salé (1e)",
 "p": "33 €",
 "th": [
 "concert"
 ],
 "sc": 13,
-"u": "https://www.paris.fr/evenements/trio-agulhon-beuf-imbert-tribute-to-sonny-rollins-126764"
-},
-{
-"id": "61555dae0f1b",
-"t": "Café littéraire à la Médiathèque de La Canopée",
-"d": "sam 16/01 10:00",
-"l": "Médiathèque de la Canopée (1e)",
-"p": "gratuit",
-"th": [
-"litterature",
-"marche-degustation"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/cafe-litteraire-11132",
-"dec": 1
+"u": "https://www.paris.fr/evenements/pablo-murgier-padzera-trio-126763"
 },
 {
 "id": "f938a154dd88",
@@ -1338,6 +1337,19 @@
 "r": "https://philharmoniedeparis.fr/fr/activite/cine-concert/29341-que-viva-mexico?itemId=145801"
 },
 {
+"id": "9d8845e63d0b",
+"t": "BEETHOVEN 1808",
+"d": "ven 21/05 20:00",
+"l": "Théâtre des Champs-Elysées (8e)",
+"p": "64 €",
+"th": [
+"concert"
+],
+"sc": 3,
+"u": "https://www.paris.fr/evenements/beethoven-1808-123652",
+"r": "https://www.orchestredechambredeparis.com/concert/beethoven-1808/"
+},
+{
 "id": "45f0237d102b",
 "t": "THE BLACK SEEDS",
 "d": "jeu 27/05 00:00",
@@ -1349,19 +1361,6 @@
 ],
 "sc": 14,
 "u": "http://www.newmorning.com/20270527-8051-the-black-seeds.html"
-},
-{
-"id": "252e588a4717",
-"t": "DIVINES LANGUEURS | Emmanuel Pahud",
-"d": "jeu 27/05 20:00",
-"l": "Théâtre des Champs-Elysées (8e)",
-"p": "64 €",
-"th": [
-"concert"
-],
-"sc": 3,
-"u": "https://www.paris.fr/evenements/divines-langueurs-emmanuel-pahud-123654",
-"r": "https://www.orchestredechambredeparis.com/concert/divines-langueurs/"
 }
 ]
 }
