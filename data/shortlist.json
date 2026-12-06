@@ -2,10 +2,10 @@
 "genere": "2026-12-06",
 "stats": {
 "rejet": 1338,
-"retenu": 2013,
+"retenu": 2014,
 "hors_zone": 659,
-"hors_horizon": 171,
-"horaire": 149,
+"hors_horizon": 169,
+"horaire": 150,
 "trop_cher": 141,
 "hors_paris_semaine": 5
 },
@@ -738,17 +738,16 @@
 "dec": 1
 },
 {
-"id": "4843a739ee1c",
-"t": "Mario Ponce-Enrile raconte Frank Sinatra, Velours, velours",
-"d": "sam 02/01 14:00",
-"l": "38Riv Jazz Club (4e)",
-"p": "16 €",
+"id": "a3bffc71ce7d",
+"t": "Nocturne gratuite",
+"d": "sam 02/01 17:00",
+"l": "Bourse de Commerce, Pinault Collection (1e)",
+"p": "?",
 "th": [
-"concert"
+"expo"
 ],
-"sc": 10,
-"u": "https://www.paris.fr/evenements/mario-ponce-enrile-raconte-frank-sinatra-velours-velours-126853",
-"r": "https://38riv.com/concerts/mario-ponce-enrile-raconte-frank-sinatra"
+"sc": 12,
+"u": "https://www.pinaultcollection.com/fr/boursedecommerce/infos-pratiques"
 },
 {
 "id": "ad2654469d8d",
