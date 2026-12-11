@@ -1,26 +1,26 @@
 {
-"genere": "2026-12-10",
+"genere": "2026-12-11",
 "stats": {
-"hors_zone": 676,
-"retenu": 2199,
-"horaire": 121,
-"hors_horizon": 146,
-"rejet": 1380,
-"trop_cher": 141,
+"trop_cher": 139,
+"rejet": 1370,
+"retenu": 2160,
+"hors_zone": 675,
+"horaire": 132,
+"hors_horizon": 139,
 "hors_paris_semaine": 4
 },
 "buckets": [
 {
 "semaine": 1,
-"debut": "2026-12-11",
-"fin": "2026-12-17",
+"debut": "2026-12-12",
+"fin": "2026-12-18",
 "cible": 5,
 "mode": "proche",
 "candidats": [
 {
 "id": "dc420b2cb824",
 "t": "Georges Kars, un Bohémien à Paris",
-"d": "ven 11/12 > 14/03",
+"d": "sam 12/12 > 14/03",
 "l": "Musée d'Art et d'Histoire du Judaïsme (4e)",
 "p": "5 €",
 "th": [
@@ -32,86 +32,32 @@
 "pe": 1
 },
 {
-"id": "3a485e96f88e",
-"t": "Rencontre avec Estelle-Sarah Bulle",
-"d": "ven 11/12 18:00",
-"l": "Bibliothèque Maryse Condé (20e)",
-"p": "gratuit",
-"th": [
-"litterature",
-"talk"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/rencontre-avec-estelle-sarah-bulle-127684",
-"dec": 1
-},
-{
-"id": "114aaae1c845",
-"t": "Laura Buenrostro Latin jazz",
-"d": "ven 11/12 20:00",
-"l": "Le Melville (8e)",
-"p": "10 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 19,
-"u": "https://www.paris.fr/evenements/laura-buenrostro-latin-jazz-126470"
-},
-{
-"id": "a9cf4ce33665",
-"t": "ABSYNTH",
-"d": "ven 11/12 20:00",
-"l": "La Gare (19e)",
-"p": "gratuit",
-"th": [
-"concert"
-],
-"sc": 18,
-"u": "https://www.paris.fr/evenements/absynth-129050"
-},
-{
-"id": "9ce39c618006",
-"t": "Le spectacle « Fanfare » au Cirque Électrique",
-"d": "sam 12/12 14:00",
-"l": "Cirque Electrique (20e)",
-"p": "10 €",
-"th": [
-"theatre",
-"cirque"
-],
-"sc": 5,
-"u": "https://www.paris.fr/evenements/le-spectacle-fanfare-au-cirque-electrique-112986",
-"r": "https://cirqueelectrique.placeminute.com/event/jeune-public-enfants/fanfare-experience-electrique,46918.html?_locale=fr",
-"dec": 1
-},
-{
-"id": "c250124931d0",
-"t": "BOUM 1986 avec Thomas Jolly",
-"d": "sam 12/12 18:00",
-"l": "Musée d'Orsay (7e)",
-"p": "?",
+"id": "c95a77e6313b",
+"t": "Monet, peindre le temps",
+"d": "sam 12/12 > 25/01",
+"l": "Musée de l'Orangerie (1e)",
+"p": "12.5 €",
 "th": [
 "expo"
 ],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/boum-1986-avec-thomas-jolly-123196",
-"r": "https://www.musee-orsay.fr/fr/programme/agenda/evenements/boum-1986-avec-thomas-jolly#prochaines-dates",
-"dec": 1
+"sc": 18,
+"u": "https://www.paris.fr/evenements/monet-peindre-le-temps-116716",
+"r": "https://www.musee-orangerie.fr/fr/programme/agenda/expositions/monet-peindre-le-temps",
+"pe": 1
 },
 {
-"id": "1e28ee2ce99e",
-"t": "Joanna Trzeciak, récital de piano",
-"d": "sam 12/12 19:00",
-"l": "Fontaine Culture (11e)",
-"p": "15 €",
+"id": "91693a076116",
+"t": "Culture club",
+"d": "sam 12/12 15:00",
+"l": "Bibliothèque François Villon (10e)",
+"p": "gratuit",
 "th": [
-"classique",
-"concert"
+"techno",
+"litterature"
 ],
-"sc": 19,
-"u": "https://www.paris.fr/evenements/joanna-trzeciak-recital-de-piano-128810",
-"r": "https://www.billetweb.fr/joanna-trzeciak"
+"sc": 4,
+"u": "https://www.paris.fr/evenements/culture-club-23513",
+"dec": 1
 },
 {
 "id": "f4a746a16ac3",
@@ -138,6 +84,21 @@
 ],
 "sc": 28,
 "u": "https://75.agendaculturel.fr/arts-du-spectacle/le-fils-de-pute-inedit.html",
+"dim_soir": 1
+},
+{
+"id": "9c62e0cd39a5",
+"t": "Hugues Leclère : récital de piano",
+"d": "dim 13/12 19:00",
+"l": "Fontaine Culture (11e)",
+"p": "15 €",
+"th": [
+"classique",
+"concert"
+],
+"sc": 19,
+"u": "https://www.paris.fr/evenements/hugues-leclere-recital-de-piano-128818",
+"r": "Billetterie",
 "dim_soir": 1
 },
 {
@@ -193,9 +154,9 @@
 "ant": "ouverte"
 },
 {
-"id": "18d97a9d5ac3",
-"t": "JAZZETTE à La Trockette 2.2",
-"d": "mer 16/12 18:00",
+"id": "7616c5fb9797",
+"t": "JAZZETTE à La Trockette 2.",
+"d": "mer 16/12 18:30",
 "l": "La Trockette (11e)",
 "p": "gratuit",
 "th": [
@@ -220,9 +181,23 @@
 "dec": 1
 },
 {
-"id": "0525eddba48e",
-"t": "Jam Session Jazz au 38Riv, animée par Solène Cairoli",
-"d": "mer 16/12 22:00",
+"id": "f4b87942c639",
+"t": "La Velu.e - cabaret de tous poils",
+"d": "jeu 17/12 18:00",
+"l": "Cirque Electrique (20e)",
+"p": "12 €",
+"th": [
+"theatre"
+],
+"sc": 5,
+"u": "https://www.paris.fr/evenements/la-velu-e-cabaret-de-tous-poils-123572",
+"r": "https://shotgun.live/fr/events/velu-e-cabaret-afterwork-le-cirque-electrique-10",
+"dec": 1
+},
+{
+"id": "7f0e6fd571b7",
+"t": "Jam Session Jazz au 38Riv, Les jeudis du CNSMDP",
+"d": "jeu 17/12 22:00",
 "l": "38Riv (4e)",
 "p": "9 €",
 "th": [
@@ -230,30 +205,8 @@
 "concert"
 ],
 "sc": 21,
-"u": "https://www.paris.fr/evenements/copie-de-jam-session-jazz-au-38riv-animee-par-solene-cairoli-80910",
-"r": "https://38riv.com/concerts?search=solene%20Cairoli&category=All"
-}
-]
-},
-{
-"semaine": 2,
-"debut": "2026-12-18",
-"fin": "2026-12-24",
-"cible": 5,
-"mode": "proche",
-"candidats": [
-{
-"id": "8eb74b85a794",
-"t": "MUSIC IS OUR SANCTUARY : TRIBUTE TO MIZELL BROTHERS BY ALDORANDE & FRIENDS",
-"d": "ven 18/12 00:00",
-"l": "New Morning (10e)",
-"p": "?",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 16,
-"u": "http://www.newmorning.com/20261218-7810-music-is-our-sanctuary-tribute-to-mizell-brothers-by-aldorande-friends.html"
+"u": "https://www.paris.fr/evenements/jam-session-jazz-au-38riv-les-jeudis-du-cnsmdp-117365",
+"r": "https://38riv.com/concerts?search=CNSMDP&category=All&easepick_start_date_max=&easepick_start_date_min=now%20-3%20hours&easepick_end_date_min=now%20-3%20hours"
 },
 {
 "id": "c094ba5b344c",
@@ -270,84 +223,93 @@
 "dec": 1
 },
 {
-"id": "e46420eb3716",
-"t": "Son, Image et Cirque. Sound Painting : Hommage à Charlot",
-"d": "ven 18/12 19:00",
-"l": "Conservatoire Municipal Jacques Ibert (19e)",
-"p": "gratuit",
-"th": [
-"concert",
-"theatre"
-],
-"sc": 18,
-"u": "https://www.paris.fr/evenements/son-image-et-cirque-sound-painting-hommage-a-charlot-128858",
-"r": "https://www.billetweb.fr/son-image-et-cirque-soundpainting-hommage-a-charlot"
-},
-{
-"id": "f547a671c23a",
-"t": "Julie Sévilla-Fraysse et Vincent Bidal font découvrir l'album «7e Art» à la Fondation des Etats Unis",
-"d": "ven 18/12 19:00",
-"l": "Fondation des Etats-Unis (14e)",
-"p": "gratuit",
-"th": [
-"concert"
-],
-"sc": 14,
-"u": "https://www.paris.fr/evenements/julie-sevilla-fraysse-et-vincent-bidal-font-decouvrir-l-album-7e-art-a-la-fondation-des-etats-unis-128673",
-"r": "https://www.billetweb.fr/musique-7eme-art-release-party"
-},
-{
-"id": "3e4a77ef32ec",
-"t": "Concert jazz – Le Paname Big Band de Musique Ensemble 20e",
-"d": "ven 18/12 19:00",
-"l": "Médiathèque Marguerite Duras (20e)",
-"p": "gratuit",
+"id": "c48562513bd0",
+"t": "Soriba Sakho",
+"d": "ven 18/12 20:00",
+"l": "La Bellevilloise (20e)",
+"p": "?",
 "th": [
 "jazz",
 "concert"
 ],
-"sc": 14,
-"u": "https://www.paris.fr/evenements/concert-jazz-le-paname-big-band-de-musique-ensemble-20e-124088"
+"sc": 25,
+"u": "https://75.agendaculturel.fr/concert/soriba-sakho-1.html"
+}
+]
 },
 {
-"id": "9011b10c3273",
-"t": "Jazz de Noël",
-"d": "ven 18/12 19:30",
-"l": "Conservatoire Municipal Charles Munch (11e)",
-"p": "gratuit",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 18,
-"u": "https://www.paris.fr/evenements/jazz-de-noel-127896"
-},
+"semaine": 2,
+"debut": "2026-12-19",
+"fin": "2026-12-25",
+"cible": 5,
+"mode": "proche",
+"candidats": [
 {
-"id": "91ec48c9a31b",
-"t": "Troc de graines et de boutures 2026",
-"d": "sam 19/12 14:00",
-"l": "Médiathèque Hélène Berr (12e)",
+"id": "3821380596df",
+"t": "Devenez bénévole pour le jardin partagé « Le petit Paradis »",
+"d": "sam 19/12 13:00",
+"l": "Jardin partagé \"Le petit Paradis\" (10e)",
 "p": "gratuit",
 "th": [
 "autre"
 ],
 "sc": 4,
-"u": "https://www.paris.fr/evenements/troc-de-graines-et-de-boutures-2025-81867",
+"u": "https://www.paris.fr/evenements/je-deviens-benevole-pour-le-jardin-partage-le-petit-paradis-un-jardin-collectif-du-10eme-124614",
 "dec": 1
 },
 {
-"id": "32d7ab8cee0a",
-"t": "Café littéraire \"club des Couronnes\"",
-"d": "sam 19/12 14:30",
-"l": "Bibliothèque Naguib Mahfouz (20e)",
+"id": "a11429ba8883",
+"t": "Le Cinéma de Virginia : Cinématch, le foot au cinéma",
+"d": "sam 19/12 14:00",
+"l": "Médiathèque Virginia Woolf (13e)",
 "p": "gratuit",
 "th": [
-"techno",
-"litterature"
+"cinema",
+"talk"
+],
+"sc": 12,
+"u": "https://www.paris.fr/evenements/le-cinema-de-virginia-cinematch-le-foot-au-cinema-123752"
+},
+{
+"id": "4444705b313d",
+"t": "Le spectacle « Fanfare » au Cirque Électrique",
+"d": "sam 19/12 14:00",
+"l": "Cirque Electrique (20e)",
+"p": "10 €",
+"th": [
+"theatre",
+"cirque"
+],
+"sc": 5,
+"u": "https://www.paris.fr/evenements/le-spectacle-fanfare-au-cirque-electrique-112986",
+"r": "https://cirqueelectrique.placeminute.com/event/jeune-public-enfants/fanfare-experience-electrique,46918.html?_locale=fr",
+"dec": 1
+},
+{
+"id": "800df42e7573",
+"t": "Secours Populaire: Donate new gifts for children in need",
+"d": "sam 19/12 14:00",
+"l": "Parvis de l’Hôtel de Ville (4e)",
+"p": "gratuit",
+"th": [
+"concert"
 ],
 "sc": 4,
-"u": "https://www.paris.fr/evenements/cafe-litteraire-club-des-couronnes-110044",
+"u": "https://www.paris.fr/evenements/secours-populaire-donate-new-gifts-for-children-in-need-128782",
+"r": "https://don.secourspopparis.org/PeresNoelverts/~mon-don?_cv=1",
 "dec": 1
+},
+{
+"id": "ee5e27cee81a",
+"t": "Concert de Noël",
+"d": "sam 19/12 16:00",
+"l": "Église Réformée de Pentemont (7e)",
+"p": "gratuit",
+"th": [
+"concert"
+],
+"sc": 12,
+"u": "https://www.paris.fr/evenements/concert-de-noel-129004"
 },
 {
 "id": "3f4002c1240f",
@@ -362,6 +324,20 @@
 "u": "https://www.paris.fr/evenements/guinguette-circus-125548",
 "r": "https://www.weezevent.com/",
 "dec": 1
+},
+{
+"id": "fb622ed8b4da",
+"t": "Le bouquiniste Mendel – de Stefan Zweig",
+"d": "sam 19/12 18:30",
+"l": "À La Folie Théâtre (11e)",
+"p": "22 €",
+"th": [
+"theatre",
+"litterature"
+],
+"sc": 12,
+"u": "https://www.paris.fr/evenements/le-bouquiniste-mendel-de-stefan-zweig-125255",
+"r": "https://folietheatre.com/spectacles/le-bouquiniste-mendel/"
 },
 {
 "id": "e8d83e3761fe",
@@ -391,6 +367,18 @@
 "u": "https://www.paris.fr/evenements/lorenzo-di-maio-ruby-129056"
 },
 {
+"id": "7db7690096ea",
+"t": "Sam Ghezzi Blues Band",
+"d": "sam 19/12 20:00",
+"l": "Le Melville (8e)",
+"p": "10 €",
+"th": [
+"concert"
+],
+"sc": 13,
+"u": "https://www.paris.fr/evenements/sam-ghezzi-blues-band-126567"
+},
+{
 "id": "cd2e14fe5f8f",
 "t": "Ciné-concert pour enfant / Cartoon’est pas si mal !",
 "d": "dim 20/12 14:00",
@@ -402,6 +390,18 @@
 ],
 "sc": 15,
 "u": "https://www.paris.fr/evenements/cine-concert-pour-enfant-cartoon-est-pas-si-mal-126585"
+},
+{
+"id": "bf40400bad76",
+"t": "Ahmed, prince de l'Alhambra Cinéma de fin d'année pour les familles à la Porte de Vanves",
+"d": "dim 20/12 14:00",
+"l": "Centre socioculturel Maurice Noguès (14e)",
+"p": "gratuit",
+"th": [
+"cinema"
+],
+"sc": 12,
+"u": "https://www.paris.fr/evenements/ahmed-prince-de-l-alhambra-cinema-de-fin-d-annee-pour-les-familles-a-la-porte-de-vanves-125769"
 },
 {
 "id": "8f74487a6f0d",
@@ -418,20 +418,6 @@
 "r": "https://lepianovache.com/?utm_source=que-faire-a-paris&utm_medium=evenement&utm_campaign=permanent&utm_content=reserver-haut-mardi#reserver"
 },
 {
-"id": "75bc9a4113d2",
-"t": "Jam Session Funk au 38Riv, animée par Pierre Gibbe",
-"d": "mar 22/12 22:00",
-"l": "38Riv (4e)",
-"p": "9 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 13,
-"u": "https://www.paris.fr/evenements/jam-session-funk-au-38riv-animee-par-pierre-gibbe-80899",
-"r": "https://38riv.com/concerts?search=pierre%20gibbe&category=39"
-},
-{
 "id": "63d6255fdbf7",
 "t": "Pacifisme et résistance dans le cinéma muet",
 "d": "mer 23/12 > 10/02",
@@ -446,25 +432,37 @@
 "pe": 1
 },
 {
-"id": "c82ae9ca2f60",
-"t": "Mario Canonge et Michel Zenino – DUO JAZZ",
-"d": "mer 23/12 18:00",
+"id": "19d6eebf3e3c",
+"t": "PERSEPHONE 4TET",
+"d": "mer 23/12 21:00",
 "l": "Le Baiser Salé (1e)",
-"p": "15 €",
+"p": "12 €",
+"th": [
+"concert"
+],
+"sc": 16,
+"u": "https://www.paris.fr/evenements/persephone-4tet-128122"
+},
+{
+"id": "a46f415f71d9",
+"t": "Jam Session Jazz au 38Riv, animée par Solène Cairoli",
+"d": "mer 23/12 22:00",
+"l": "38Riv (4e)",
+"p": "9 €",
 "th": [
 "jazz",
 "concert"
 ],
-"sc": 16,
-"u": "https://www.paris.fr/evenements/mario-canonge-et-michel-zenino-duo-jazz-115810",
-"r": "https://www.lebaisersale.com/fr/agenda?tag=21"
+"sc": 21,
+"u": "https://www.paris.fr/evenements/copie-de-jam-session-jazz-au-38riv-animee-par-solene-cairoli-80910",
+"r": "https://38riv.com/concerts?search=solene%20Cairoli&category=All"
 }
 ]
 },
 {
 "semaine": 3,
-"debut": "2026-12-25",
-"fin": "2026-12-31",
+"debut": "2026-12-26",
+"fin": "2027-01-01",
 "cible": 5,
 "mode": "proche",
 "candidats": [
@@ -593,6 +591,34 @@
 "dec": 1
 },
 {
+"id": "41c4f26a52c0",
+"t": "Jam Session Funk au 38Riv, animée par Pierre Gibbe",
+"d": "mar 29/12 22:00",
+"l": "38Riv (4e)",
+"p": "9 €",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 13,
+"u": "https://www.paris.fr/evenements/jam-session-funk-au-38riv-animee-par-pierre-gibbe-80899",
+"r": "https://38riv.com/concerts?search=pierre%20gibbe&category=39"
+},
+{
+"id": "fc30309fef85",
+"t": "Mario Canonge et Michel Zenino – DUO JAZZ",
+"d": "mer 30/12 18:00",
+"l": "Le Baiser Salé (1e)",
+"p": "15 €",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 16,
+"u": "https://www.paris.fr/evenements/mario-canonge-et-michel-zenino-duo-jazz-115810",
+"r": "https://www.lebaisersale.com/fr/agenda?tag=21"
+},
+{
 "id": "29063f5ad2d4",
 "t": "L'Etonnant Noël de monsieur Scrooge - succès, reprise au Théâtre Douze !",
 "d": "mer 30/12 18:00",
@@ -634,20 +660,6 @@
 "u": "http://www.newmorning.com/20261231-8026-le-grand-reveillon-du-nouvel-an.html"
 },
 {
-"id": "3c5ebfee0645",
-"t": "Jam session funk/néo soul à Paris",
-"d": "jeu 31/12 18:00",
-"l": "Restaurant Marilou (9e)",
-"p": "gratuit",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 8,
-"u": "https://www.paris.fr/evenements/jam-session-funk-neo-soul-a-paris-106759",
-"r": "marilou-lerestau.fr/event-list"
-},
-{
 "id": "eea95561fdde",
 "t": "Réveillon Do Brasil - Nouvel An 100% Brazil Vibes 2027 !",
 "d": "jeu 31/12 21:00",
@@ -672,42 +684,16 @@
 "sc": 2,
 "u": "https://www.paris.fr/evenements/la-nuit-disco-le-reveillon-128964",
 "dec": 1
-},
-{
-"id": "0a838710bdd7",
-"t": "CALOÉ & GILLIAM SAYAD présentent Ella, Duke, Caloé, Gilliam … et vous ! MIDNIGHT JAZZ & GLAMOUR New Year's Eve",
-"d": "jeu 31/12 21:30",
-"l": "Le Baiser Salé (1e)",
-"p": "55 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 10,
-"u": "https://www.paris.fr/evenements/caloe-gilliam-sayad-presentent-ella-duke-caloe-gilliam-et-vous-midnight-jazz-glamour-new-year-s-eve-2027-129116"
 }
 ]
 },
 {
 "semaine": 4,
-"debut": "2027-01-01",
-"fin": "2027-01-07",
+"debut": "2027-01-02",
+"fin": "2027-01-08",
 "cible": 1,
 "mode": "moyen",
 "candidats": [
-{
-"id": "a8db16ed37e4",
-"t": "Le temps des histoires",
-"d": "sam 02/01 09:30",
-"l": "Bibliothèque Naguib Mahfouz (20e)",
-"p": "gratuit",
-"th": [
-"autre"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/le-temps-des-histoires-118230",
-"dec": 1
-},
 {
 "id": "d522cf6cfef2",
 "t": "Échecs & Jam ! Entrée à prix libre",
@@ -721,34 +707,6 @@
 "u": "https://www.paris.fr/evenements/echecs-jam-entree-a-prix-libre-129104"
 },
 {
-"id": "0a4ab79256f0",
-"t": "Blackmany Experience, Reborn Live au 38Riv Jazz Club",
-"d": "mar 05/01 18:30",
-"l": "38Riv Jazz Club (4e)",
-"p": "24 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 12,
-"u": "https://www.paris.fr/evenements/blackmany-experience-reborn-live-au-38riv-jazz-club-127942",
-"r": "https://38riv.com/concerts/blackmany-experience"
-},
-{
-"id": "8d2fc5119caa",
-"t": "Une Riposte poétique se profile au Théâtre de la Concorde !",
-"d": "mer 06/01 18:00",
-"l": "Théâtre de la Concorde (8e)",
-"p": "gratuit",
-"th": [
-"theatre",
-"talk"
-],
-"sc": 12,
-"u": "https://www.paris.fr/evenements/une-riposte-poetique-se-profile-au-theatre-de-la-concorde-128913",
-"r": "https://billetterie.theatredelaconcorde.paris/selection/event/date?productId=10230143735553"
-},
-{
 "id": "427870b89157",
 "t": "À l’œuvre : Erik Gärdefors (Grift)",
 "d": "jeu 07/01 18:00",
@@ -760,16 +718,21 @@
 "sc": 16,
 "u": "https://www.paris.fr/evenements/a-l-oeuvre-erik-gardefors-grift-126993",
 "r": "https://paris.si.se/agenda/a-loeuvre-erik-gardefors-grift/"
-}
-]
 },
 {
-"semaine": 5,
-"debut": "2027-01-08",
-"fin": "2027-01-14",
-"cible": 1,
-"mode": "moyen",
-"candidats": [
+"id": "c3bbfdd14238",
+"t": "Les bals de Sangnier",
+"d": "ven 08/01 13:30",
+"l": "Centre Paris Anim' Marc Sangnier (14e)",
+"p": "gratuit",
+"th": [
+"danse"
+],
+"sc": 6,
+"u": "https://www.paris.fr/evenements/the-dansant-123031",
+"r": "https://marcsangnier.aniapp.fr",
+"dec": 1
+},
 {
 "id": "b200c34d5bdc",
 "t": "«Les Parapluies de Cherbourg» en concert au 38Riv Jazz Club",
@@ -796,11 +759,20 @@
 ],
 "sc": 17,
 "u": "https://75.agendaculturel.fr/concert/manuel-rocheman-trio.html"
+}
+]
 },
 {
-"id": "232ded8954c4",
+"semaine": 5,
+"debut": "2027-01-09",
+"fin": "2027-01-15",
+"cible": 1,
+"mode": "moyen",
+"candidats": [
+{
+"id": "f2d48e31ae6c",
 "t": "Quand la musique se dessine : concert & rencontre",
-"d": "sam 09/01 15:00",
+"d": "sam 09/01 15:30",
 "l": "Médiathèque Hélène Berr (12e)",
 "p": "gratuit",
 "th": [
@@ -824,38 +796,63 @@
 "dec": 1
 },
 {
-"id": "6ed4165c6ab1",
-"t": "Thomas Curbillon Quartet",
-"d": "mar 12/01 19:30",
-"l": "Le Melville (8e)",
-"p": "10 €",
+"id": "c56de9a2b450",
+"t": "AUTUMN!",
+"d": "mer 13/01 00:00",
+"l": "New Morning (10e)",
+"p": "?",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 14,
+"u": "http://www.newmorning.com/20270113-8037-autumn-.html"
+},
+{
+"id": "0b04e265be15",
+"t": "JAZZ : Master Class Romain Pilon et concert",
+"d": "ven 15/01 14:00",
+"l": "Conservatoire Municipal Charles Munch (11e)",
+"p": "gratuit",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 18,
+"u": "https://www.paris.fr/evenements/jazz-master-class-romain-pilon-et-concert-129382"
+},
+{
+"id": "34b4072ca6e4",
+"t": "Trio Agulhon / Beuf / Imbert – Tribute to Sonny Rollins",
+"d": "ven 15/01 18:00",
+"l": "Le Baiser Salé (1e)",
+"p": "33 €",
 "th": [
 "concert"
 ],
 "sc": 13,
-"u": "https://www.paris.fr/evenements/thomas-curbillon-quartet-129058"
+"u": "https://www.paris.fr/evenements/trio-agulhon-beuf-imbert-tribute-to-sonny-rollins-126764"
 }
 ]
 },
 {
 "semaine": 6,
-"debut": "2027-01-15",
-"fin": "2027-01-21",
+"debut": "2027-01-16",
+"fin": "2027-01-22",
 "cible": 1,
 "mode": "moyen",
 "candidats": [
 {
-"id": "e14098992007",
-"t": "Un pieu à soi : Virginia Woolf regarde Buffy - Rencontre avec Ivan Berquiez",
-"d": "ven 15/01 18:00",
-"l": "Bibliothèque Toni Morrison (11e)",
+"id": "cb7b94f21a27",
+"t": "Graine de livres",
+"d": "sam 16/01 09:30",
+"l": "Bibliothèque Maurice Genevoix (18e)",
 "p": "gratuit",
 "th": [
-"litterature",
-"talk"
+"litterature"
 ],
 "sc": 4,
-"u": "https://www.paris.fr/evenements/un-pieu-a-soi-virginia-woolf-regarde-buffy-rencontre-avec-ivan-berquiez-127528",
+"u": "https://www.paris.fr/evenements/graine-de-livres-bebes-117634",
 "dec": 1
 },
 {
@@ -898,29 +895,6 @@
 "r": "mailto:bibliotheque.cinema@paris.fr"
 },
 {
-"id": "2d729d5198b1",
-"t": "Capra (une chèvre), Jeanne Candel - la vie brève",
-"d": "jeu 21/01 > 07/02",
-"l": "Théâtre de l'Aquarium (12e)",
-"p": "5 €",
-"th": [
-"theatre"
-],
-"sc": 18,
-"u": "https://www.paris.fr/evenements/capra-une-chevre-jeanne-candel-la-vie-breve-129294",
-"r": "https://aquarium.mapado.com/event/871613-capra-une-chevre",
-"pe": 1
-}
-]
-},
-{
-"semaine": 7,
-"debut": "2027-01-22",
-"fin": "2027-01-28",
-"cible": 1,
-"mode": "moyen",
-"candidats": [
-{
 "id": "9670bd82417d",
 "t": "Dorothy Donegan par Nina Gat, Femmage au 38Riv Jazz Club",
 "d": "ven 22/01 18:30",
@@ -932,7 +906,16 @@
 ],
 "sc": 18,
 "u": "https://www.paris.fr/evenements/dorothy-donegan-par-nina-gat-femmage-au-38riv-jazz-club-128537"
+}
+]
 },
+{
+"semaine": 7,
+"debut": "2027-01-23",
+"fin": "2027-01-29",
+"cible": 1,
+"mode": "moyen",
+"candidats": [
 {
 "id": "2962b61a66b8",
 "t": "Vernissage d'exposition \"La Ville\" - restitution de résidence artistique",
@@ -960,6 +943,20 @@
 "r": "https://app.piano-academie.com/events/henri-louis-liberte-egalite-fraternite-13-novembre-2026?_gl=1*euc1rh*_gcl_aw*R0NMLjE3OTE5OTg0NzkuQ2p3S0NBancwTHpXQmhCT0Vpd0FLUWQwY0lWUU1INUQ0cUZTVl9xSVItYndzQ1NQT05QS19XdW1ZRTFkWXJMTUV5UEdfQTF3aVFXYVp4b0M1bklRQXZEX0J3RQ..*_gcl_au*MTIxMzE2NjE4MC4xNzg3NzUyMTQx"
 },
 {
+"id": "30e10a93edc7",
+"t": "Visions sonores : Berlin, symphonie d'une grande ville et L'Homme à la caméra",
+"d": "dim 24/01 16:00",
+"l": "Cité de la musique, Salle des concerts (Paris)",
+"p": "11 €",
+"th": [
+"cinema",
+"classique"
+],
+"sc": 18,
+"u": "https://philharmoniedeparis.fr/fr/activite/cine-concert/29354-visions-sonores",
+"ant": "ouverte"
+},
+{
 "id": "56e30382794d",
 "t": "Beethoven transcrit",
 "d": "mar 26/01 18:00",
@@ -972,43 +969,28 @@
 "u": "https://www.paris.fr/evenements/beethoven-transcrit-126625"
 },
 {
-"id": "323f62b5669f",
-"t": "Collectif Washing Washing - Valve Manœuvre et Alina Tskhovryebova et Lucas Resende - Unfolding - déversé",
-"d": "jeu 28/01 18:30",
-"l": "Le Regard du Cygne (20e)",
-"p": "10 €",
+"id": "74159585c741",
+"t": "L’histoire de la Ferme Montsouris en film et en rencontre",
+"d": "ven 29/01 17:00",
+"l": "Ferme Montsouris (14e)",
+"p": "gratuit",
 "th": [
-"danse"
+"cinema",
+"talk"
 ],
-"sc": 5,
-"u": "https://www.paris.fr/evenements/collectif-washing-washing-valve-manoeuvre-et-alina-tskhovryebova-et-lucas-resende-unfolding-deverse-126744",
-"r": "https://www.faitsdhiver.com/billetterie/",
+"sc": 6,
+"u": "https://www.paris.fr/evenements/l-histoire-de-la-ferme-montsouris-en-film-et-en-rencontre-128822",
 "dec": 1
 }
 ]
 },
 {
 "semaine": 8,
-"debut": "2027-01-29",
-"fin": "2027-02-11",
+"debut": "2027-01-30",
+"fin": "2027-02-12",
 "cible": 1,
 "mode": "anticiper",
 "candidats": [
-{
-"id": "809f0a1949f2",
-"t": "Constanza Macras, Dorky Park, The Hunger",
-"d": "ven 29/01 > 30/01",
-"l": "Opéra de Lille (Lille)",
-"p": "6 €",
-"th": [
-"danse"
-],
-"sc": 12,
-"u": "https://www.opera-lille.fr/spectacle/the-hunger/",
-"pe": 1,
-"ant": "ouverte",
-"train": "1h00"
-},
 {
 "id": "1f962b2263ac",
 "t": "TIGRANE KAZAZIAN",
@@ -1037,6 +1019,21 @@
 "ant": "ouverte"
 },
 {
+"id": "b58b59d88fd6",
+"t": "Debussy, Pelléas et Mélisande",
+"d": "dim 07/02 > 28/02",
+"l": "Opéra national du Rhin, Opéra de Strasbourg (Strasbourg)",
+"p": "6 €",
+"th": [
+"classique"
+],
+"sc": 4,
+"u": "https://www.operanationaldurhin.eu/fr/spectacles/saison-26-27/opera-1/pelleas-et-melisande",
+"pe": 1,
+"ant": "ouverte",
+"train": "1h50"
+},
+{
 "id": "2e13a42f8e03",
 "t": "Massenet, Werther",
 "d": "jeu 11/02 > 12/03",
@@ -1054,24 +1051,11 @@
 },
 {
 "semaine": 10,
-"debut": "2027-02-12",
-"fin": "2027-02-25",
+"debut": "2027-02-13",
+"fin": "2027-02-26",
 "cible": 1,
 "mode": "anticiper",
 "candidats": [
-{
-"id": "469246b81401",
-"t": "LOWLAND BROTHERS",
-"d": "ven 12/02 00:00",
-"l": "New Morning (10e)",
-"p": "?",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 14,
-"u": "http://www.newmorning.com/20270212-8030-lowland-brothers.html"
-},
 {
 "id": "42355376ef33",
 "t": "Stéphane Degout et Quatuor Diotima",
@@ -1098,16 +1082,20 @@
 "sc": 20,
 "u": "https://philharmoniedeparis.fr/fr/activite/recital-piano/29203-helene-grimaud",
 "ant": "ouverte"
-}
-]
 },
 {
-"semaine": 12,
-"debut": "2027-02-26",
-"fin": "2027-03-18",
-"cible": 1,
-"mode": "anticiper",
-"candidats": [
+"id": "150b9c678c3e",
+"t": "MAX BEESLEY FT. OMAR & CHRISTIAN SANDS",
+"d": "ven 26/02 00:00",
+"l": "New Morning (10e)",
+"p": "?",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 14,
+"u": "http://www.newmorning.com/20270226-8056-max-beesley-ft-omar-christian-sands.html"
+},
 {
 "id": "5e82aecb3ae8",
 "t": "Il virtuoso italiano, de Vivaldi à Cinecittà",
@@ -1121,7 +1109,16 @@
 "sc": 15,
 "u": "https://www.chatelet.com/programmation/26-27/il-virtuoso-italiano/",
 "ant": "ouverte"
+}
+]
 },
+{
+"semaine": 12,
+"debut": "2027-02-27",
+"fin": "2027-03-19",
+"cible": 1,
+"mode": "anticiper",
+"candidats": [
 {
 "id": "0776f64322e5",
 "t": "Benjamin Bernheim, récital de chant",
@@ -1162,13 +1159,26 @@
 "u": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala",
 "dim_soir": 1,
 "ant": "ouverte"
+},
+{
+"id": "2d05a64961dc",
+"t": "DAVID KRAKAUER'S KLEZMER NY",
+"d": "jeu 18/03 00:00",
+"l": "New Morning (10e)",
+"p": "?",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 14,
+"u": "http://www.newmorning.com/20270318-8025-david-krakauer-s-klezmer-ny.html"
 }
 ]
 },
 {
 "semaine": 15,
-"debut": "2027-03-19",
-"fin": "2027-04-15",
+"debut": "2027-03-20",
+"fin": "2027-04-16",
 "cible": 1,
 "mode": "anticiper",
 "candidats": [
@@ -1232,8 +1242,8 @@
 },
 {
 "semaine": 19,
-"debut": "2027-04-16",
-"fin": "2027-05-13",
+"debut": "2027-04-17",
+"fin": "2027-05-14",
 "cible": 1,
 "mode": "anticiper",
 "candidats": [
@@ -1296,8 +1306,8 @@
 },
 {
 "semaine": 23,
-"debut": "2027-05-14",
-"fin": "2027-06-10",
+"debut": "2027-05-15",
+"fin": "2027-06-11",
 "cible": 1,
 "mode": "anticiper",
 "candidats": [
@@ -1315,19 +1325,6 @@
 "r": "https://philharmoniedeparis.fr/fr/activite/cine-concert/29341-que-viva-mexico?itemId=145801"
 },
 {
-"id": "284f16f245db",
-"t": "BEETHOVEN 1808",
-"d": "ven 21/05 20:00",
-"l": "Théâtre des Champs-Elysées (8e)",
-"p": "64 €",
-"th": [
-"concert"
-],
-"sc": 3,
-"u": "https://www.paris.fr/evenements/beethoven-1808-124757",
-"r": "https://www.orchestredechambredeparis.com/concert/beethoven-1808/"
-},
-{
 "id": "45f0237d102b",
 "t": "THE BLACK SEEDS",
 "d": "jeu 27/05 00:00",
@@ -1339,6 +1336,19 @@
 ],
 "sc": 14,
 "u": "http://www.newmorning.com/20270527-8051-the-black-seeds.html"
+},
+{
+"id": "252e588a4717",
+"t": "DIVINES LANGUEURS | Emmanuel Pahud",
+"d": "jeu 27/05 20:00",
+"l": "Théâtre des Champs-Elysées (8e)",
+"p": "64 €",
+"th": [
+"concert"
+],
+"sc": 3,
+"u": "https://www.paris.fr/evenements/divines-langueurs-emmanuel-pahud-123654",
+"r": "https://www.orchestredechambredeparis.com/concert/divines-langueurs/"
 }
 ]
 }
