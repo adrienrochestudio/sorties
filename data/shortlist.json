@@ -1,11 +1,11 @@
 {
 "genere": "2026-12-13",
 "stats": {
-"rejet": 1269,
-"retenu": 2022,
+"rejet": 1275,
+"retenu": 1745,
 "hors_zone": 626,
+"horaire": 402,
 "hors_horizon": 129,
-"horaire": 134,
 "trop_cher": 138,
 "hors_paris_semaine": 4
 },
@@ -85,23 +85,9 @@
 "r": "https://lepianovache.com/?utm_source=que-faire-a-paris&utm_medium=evenement&utm_campaign=permanent&utm_content=reserver-haut-lundi#reserver"
 },
 {
-"id": "559af9177b82",
-"t": "Ciné-rencontre avec Bruno Podalydès et la comédienne Florence Müller",
-"d": "mar 15/12 18:00",
-"l": "Forum des images (1e)",
-"p": "6 €",
-"th": [
-"talk"
-],
-"sc": 6,
-"u": "https://www.paris.fr/evenements/cine-rencontre-avec-bruno-podalydes-et-la-comedienne-florence-muller-128800",
-"r": "https://billetterie.forumdesimages.fr/cine-rencontre-avec-bruno-podalydes-et-florence-muller-loisirs-salle-300-forum-des-images-paris-15-decembre-2026-css5-fdiweb-pg101-ri12003821.html",
-"dec": 1
-},
-{
-"id": "a4ffdae3ea46",
+"id": "3dc3cf5d5464",
 "t": "Solstice Trio, En partenariat avec le CMDL au 38Riv Jazz Clu",
-"d": "mer 16/12 18:30",
+"d": "mer 16/12 20:30",
 "l": "38Riv Jazz Club (4e)",
 "p": "21 €",
 "th": [
@@ -124,20 +110,6 @@
 "sc": 21,
 "u": "https://www.paris.fr/evenements/copie-de-jam-session-jazz-au-38riv-animee-par-solene-cairoli-80910",
 "r": "https://38riv.com/concerts?search=solene%20Cairoli&category=All"
-},
-{
-"id": "f4b87942c639",
-"t": "La Velu.e - cabaret de tous poils",
-"d": "jeu 17/12 18:00",
-"l": "Cirque Electrique (20e)",
-"p": "12 €",
-"th": [
-"theatre"
-],
-"sc": 5,
-"u": "https://www.paris.fr/evenements/la-velu-e-cabaret-de-tous-poils-123572",
-"r": "https://shotgun.live/fr/events/velu-e-cabaret-afterwork-le-cirque-electrique-10",
-"dec": 1
 },
 {
 "id": "e260d57f4d8a",
@@ -207,6 +179,34 @@
 "u": "https://75.agendaculturel.fr/concert/soriba-sakho-1.html"
 },
 {
+"id": "eb4864317ee8",
+"t": "Histoires sous le frangipanier",
+"d": "sam 19/12 09:30",
+"l": "Bibliothèque Aimé Césaire (14e)",
+"p": "gratuit",
+"th": [
+"autre"
+],
+"sc": 4,
+"u": "https://www.paris.fr/evenements/copie-de-histoires-sous-le-frangipanier-52678",
+"dec": 1
+},
+{
+"id": "4444705b313d",
+"t": "Le spectacle « Fanfare » au Cirque Électrique",
+"d": "sam 19/12 14:00",
+"l": "Cirque Electrique (20e)",
+"p": "10 €",
+"th": [
+"theatre",
+"cirque"
+],
+"sc": 5,
+"u": "https://www.paris.fr/evenements/le-spectacle-fanfare-au-cirque-electrique-112986",
+"r": "https://cirqueelectrique.placeminute.com/event/jeune-public-enfants/fanfare-experience-electrique,46918.html?_locale=fr",
+"dec": 1
+},
+{
 "id": "3f4002c1240f",
 "t": "Guinguette Circus",
 "d": "sam 19/12 18:00",
@@ -245,37 +245,36 @@
 "mode": "proche",
 "candidats": [
 {
-"id": "9f1e0bae3025",
-"t": "Bookclub",
-"d": "mar 22/12 18:00",
-"l": "Centre Paris Anim' Bessie Smith( ex Reuilly) (12e)",
-"p": "gratuit",
+"id": "9b505d58db7e",
+"t": "Et n'oubliez pas la pièce (de Fred RADIX)",
+"d": "lun 21/12 19:30",
+"l": "Théâtre de la Gaîté-Montparnasse (14e)",
+"p": "28 €",
 "th": [
-"litterature"
+"theatre"
 ],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/bookclub-125091",
-"r": "https://claje.asso.fr/convivialite-bookclub/",
+"sc": 8,
+"u": "https://www.paris.fr/evenements/et-n-oubliez-pas-la-piece-de-fred-radix-123439",
+"r": "https://gaite.com/spectacles/et-noubliez-pas-la-piece/"
+},
+{
+"id": "7832e5fd1ae9",
+"t": "Cours de danse en couple : konpa",
+"d": "mar 22/12 20:00",
+"l": "Restaurant RIZDJONDJON (2e)",
+"p": "?",
+"th": [
+"danse"
+],
+"sc": 1,
+"u": "https://www.paris.fr/evenements/cours-de-danse-en-couple-konpa-64560",
+"r": "https://www.instagram.com/p/C8wlyOQIKev/",
 "dec": 1
 },
 {
-"id": "8f74487a6f0d",
-"t": "Les mardis pop du Piano Vache",
-"d": "mar 22/12 18:30",
-"l": "Le Piano Vache (5e)",
-"p": "gratuit",
-"th": [
-"classique",
-"concert"
-],
-"sc": 14,
-"u": "https://www.paris.fr/evenements/les-mardis-blues-du-piano-vache-125555",
-"r": "https://lepianovache.com/?utm_source=que-faire-a-paris&utm_medium=evenement&utm_campaign=permanent&utm_content=reserver-haut-mardi#reserver"
-},
-{
-"id": "ee70eaf5df9b",
+"id": "6b4e77325b3a",
 "t": "Noé Berne, Jazz, groove au 38Riv Jazz Club",
-"d": "mar 22/12 18:30",
+"d": "mar 22/12 20:30",
 "l": "38Riv Jazz Club (4e)",
 "p": "24 €",
 "th": [
@@ -315,20 +314,6 @@
 "pe": 1
 },
 {
-"id": "c82ae9ca2f60",
-"t": "Mario Canonge et Michel Zenino – DUO JAZZ",
-"d": "mer 23/12 18:00",
-"l": "Le Baiser Salé (1e)",
-"p": "15 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 16,
-"u": "https://www.paris.fr/evenements/mario-canonge-et-michel-zenino-duo-jazz-115810",
-"r": "https://www.lebaisersale.com/fr/agenda?tag=21"
-},
-{
 "id": "77b1a7583222",
 "t": "Victor Demange Trio",
 "d": "mer 23/12 19:30",
@@ -339,6 +324,18 @@
 ],
 "sc": 13,
 "u": "https://www.paris.fr/evenements/victor-demange-trio-126568"
+},
+{
+"id": "1b21a57f85f4",
+"t": "PERSEPHONE 4TET",
+"d": "mer 23/12 20:00",
+"l": "Le Baiser Salé (1e)",
+"p": "13 €",
+"th": [
+"concert"
+],
+"sc": 16,
+"u": "https://www.paris.fr/evenements/persephone-4tet-128121"
 },
 {
 "id": "73aeefa07fa3",
@@ -395,19 +392,19 @@
 "u": "http://www.newmorning.com/20261226-7812-no-mess-the-james-brown-tribute.html"
 },
 {
-"id": "f7e4dccc5276",
-"t": "Le spectacle « Fanfare » au Cirque Électrique",
-"d": "sam 26/12 14:00",
-"l": "Cirque Electrique (20e)",
-"p": "10 €",
+"id": "d35b7f72becc",
+"t": "Le Festival du Merveilleux des Pavillons de Bercy",
+"d": "sam 26/12 > 03/01",
+"l": "Pavillons de Bercy - Musée des Arts Forains (12e)",
+"p": "15 €",
 "th": [
-"theatre",
-"cirque"
+"autre"
 ],
-"sc": 5,
-"u": "https://www.paris.fr/evenements/le-spectacle-fanfare-au-cirque-electrique-112986",
-"r": "https://cirqueelectrique.placeminute.com/event/jeune-public-enfants/fanfare-experience-electrique,46918.html?_locale=fr",
-"dec": 1
+"sc": 0,
+"u": "https://www.paris.fr/evenements/le-festival-du-merveilleux-des-pavillons-de-bercy-127521",
+"r": "https://arts-forains.com/actualites/festival-du-merveilleux-2026",
+"dec": 1,
+"pe": 1
 },
 {
 "id": "e830dad7e21c",
@@ -473,34 +470,6 @@
 "mode": "proche",
 "candidats": [
 {
-"id": "f3b0b7283850",
-"t": "Université populaire de la rationalité et de l'esprit critique",
-"d": "mar 29/12 18:30",
-"l": "Amphithéâtre Richelieu (5e)",
-"p": "gratuit",
-"th": [
-"concert",
-"talk"
-],
-"sc": 8,
-"u": "https://www.paris.fr/evenements/universite-populaire-de-la-rationalite-et-de-l-esprit-critique-128616",
-"r": "https://www.billetweb.fr/universite-populaire-de-la-rationalite-et-de-lesprit-critique?multi=16474&margin=no_margin&ref=16474&color=fab600&parent=agendaculturel-faculte-des-lettres-sorbonne-universite"
-},
-{
-"id": "29063f5ad2d4",
-"t": "L'Etonnant Noël de monsieur Scrooge - succès, reprise au Théâtre Douze !",
-"d": "mer 30/12 18:00",
-"l": "Centre Paris Anim' Maurice Ravel (12e)",
-"p": "9 €",
-"th": [
-"theatre",
-"litterature"
-],
-"sc": 7,
-"u": "https://www.paris.fr/evenements/l-etonnant-noel-de-monsieur-scrooge-succes-reprise-au-theatre-douze-129071",
-"r": "http://www.theatredouze.fr/pages/Tarifs_article-286.html"
-},
-{
 "id": "bcb76f33542c",
 "t": "LE GRAND RÉVEILLON DU NOUVEL AN",
 "d": "jeu 31/12 00:00",
@@ -512,20 +481,6 @@
 ],
 "sc": 14,
 "u": "http://www.newmorning.com/20261231-8026-le-grand-reveillon-du-nouvel-an.html"
-},
-{
-"id": "3c5ebfee0645",
-"t": "Jam session funk/néo soul à Paris",
-"d": "jeu 31/12 18:00",
-"l": "Restaurant Marilou (9e)",
-"p": "gratuit",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 8,
-"u": "https://www.paris.fr/evenements/jam-session-funk-neo-soul-a-paris-106759",
-"r": "marilou-lerestau.fr/event-list"
 },
 {
 "id": "8a135837817c",
@@ -580,6 +535,20 @@
 "u": "https://www.paris.fr/evenements/les-animations-de-janvier-a-l-heure-joyeuse-129268",
 "dec": 1,
 "pe": 1
+},
+{
+"id": "ad986b34c16a",
+"t": "Jam Session Soul Funk ouverte à tous",
+"d": "ven 01/01 19:00",
+"l": "Tennessee Bar (5e)",
+"p": "gratuit",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 6,
+"u": "https://www.paris.fr/evenements/jam-session-soul-funk-ouverte-a-tous-126451",
+"r": "https://streetjam-paris.web.app"
 },
 {
 "id": "a8db16ed37e4",
@@ -682,6 +651,34 @@
 "u": "https://www.paris.fr/evenements/plutot-crever-118114",
 "r": "https://comedie-bastille-billetterie.tickandlive.com/evenement/plutot-crever-les-swinging-poules",
 "dim_soir": 1
+},
+{
+"id": "26407182b085",
+"t": "Je suis Scarlett, Vivien Leigh, au-delà du mythe",
+"d": "dim 03/01 18:00",
+"l": "À LA FOLIE THEATRE (11e)",
+"p": "10 €",
+"th": [
+"theatre"
+],
+"sc": 7,
+"u": "https://www.paris.fr/evenements/je-suis-scarlett-vivien-leigh-au-dela-du-mythe-116718",
+"r": "https://folietheatre.com/spectacles/je-suis-scarlett-vivien-leigh-au-dela-du-mythe/",
+"dim_soir": 1
+},
+{
+"id": "198aace84230",
+"t": "Mentalisme & Esprit critique !",
+"d": "dim 03/01 18:00",
+"l": "Théâtre Clavel (19e)",
+"p": "21 €",
+"th": [
+"theatre"
+],
+"sc": 6,
+"u": "https://www.paris.fr/evenements/mentalisme-esprit-critique-126199",
+"r": "https://www.magicien-mentaliste.com/clavel",
+"dim_soir": 1
 }
 ]
 },
@@ -692,19 +689,6 @@
 "cible": 1,
 "mode": "moyen",
 "candidats": [
-{
-"id": "427870b89157",
-"t": "À l’œuvre : Erik Gärdefors (Grift)",
-"d": "jeu 07/01 18:00",
-"l": "Institut Suédois (3e)",
-"p": "gratuit",
-"th": [
-"concert"
-],
-"sc": 16,
-"u": "https://www.paris.fr/evenements/a-l-oeuvre-erik-gardefors-grift-126993",
-"r": "https://paris.si.se/agenda/a-loeuvre-erik-gardefors-grift/"
-},
 {
 "id": "c3bbfdd14238",
 "t": "Les bals de Sangnier",
@@ -758,6 +742,19 @@
 ],
 "sc": 14,
 "u": "https://www.paris.fr/evenements/quand-la-musique-se-dessine-concert-rencontre-129355"
+},
+{
+"id": "8c7a69c40a50",
+"t": "#LaJamDuDimanche DE MAXENCE LEROY",
+"d": "dim 10/01 19:30",
+"l": "Le Baiser Salé (1e)",
+"p": "?",
+"th": [
+"concert"
+],
+"sc": 12,
+"u": "https://www.paris.fr/evenements/lajamdudimanche-de-maxence-leroy-114901",
+"dim_soir": 1
 }
 ]
 },
@@ -855,18 +852,18 @@
 "ant": "ouverte"
 },
 {
-"id": "9007e9d033ce",
-"t": "Ciné-concert à la bibliothèque du cinéma François Truffaut",
-"d": "mar 19/01 18:00",
-"l": "Bibliothèque du cinéma François Truffaut (1e)",
-"p": "gratuit",
+"id": "2d729d5198b1",
+"t": "«Capra (une chèvre)», Jeanne Candel - la vie brève",
+"d": "jeu 21/01 > 07/02",
+"l": "Théâtre de l'Aquarium (12e)",
+"p": "5 €",
 "th": [
-"cinema",
-"concert"
+"theatre"
 ],
-"sc": 32,
-"u": "https://www.paris.fr/evenements/cine-concert-a-la-bibliotheque-du-cinema-francois-truffaut-128762",
-"r": "mailto:bibliotheque.cinema@paris.fr"
+"sc": 18,
+"u": "https://www.paris.fr/evenements/capra-une-chevre-jeanne-candel-la-vie-breve-129294",
+"r": "https://aquarium.mapado.com/event/871613-capra-une-chevre",
+"pe": 1
 },
 {
 "id": "2962b61a66b8",
@@ -917,30 +914,30 @@
 "mode": "moyen",
 "candidats": [
 {
-"id": "56e30382794d",
-"t": "Beethoven transcrit",
-"d": "mar 26/01 18:00",
-"l": "Conservatoire Municipal Nadia et Lili Boulanger (9e)",
-"p": "gratuit",
+"id": "e973eae8ffc4",
+"t": "Gianluca Figliola Trio",
+"d": "mer 27/01 19:30",
+"l": "Le Melville (8e)",
+"p": "10 €",
 "th": [
 "concert"
 ],
-"sc": 20,
-"u": "https://www.paris.fr/evenements/beethoven-transcrit-126625"
+"sc": 13,
+"u": "https://www.paris.fr/evenements/gianluca-figliola-trio-129026"
 },
 {
-"id": "0625b4ee28fb",
-"t": "Concert de musique de chambre par le conservatoire Mozart du Centre Paris",
-"d": "mer 27/01 18:00",
-"l": "Bibliothèque historique de la Ville de Paris (BHVP) (4e)",
-"p": "gratuit",
+"id": "5fe59c84284d",
+"t": "#JazzDeDemain Élise Allasia",
+"d": "jeu 28/01 20:00",
+"l": "Le Baiser Salé (1e)",
+"p": "25 €",
 "th": [
-"classique",
+"jazz",
 "concert"
 ],
-"sc": 14,
-"u": "https://www.paris.fr/evenements/concert-de-musique-de-chambre-par-le-conservatoire-mozart-du-centre-paris-127295",
-"r": "https://www.billetweb.fr/concert-du-conservatoire-mozart-du-centre-paris1"
+"sc": 13,
+"u": "https://www.paris.fr/evenements/jazzdedemain-elise-allasia-117662",
+"r": "https://www.billetweb.fr/jazzdedemain-elise-allasia-elise-allasia-voix-lead-tba3"
 },
 {
 "id": "74159585c741",
