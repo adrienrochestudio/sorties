@@ -21,7 +21,7 @@
   20
  ],
  "dispo": {
-  "lundi_jeudi_debut_min": "18:00",
+  "lundi_jeudi_debut_min": "19:00",
   "dimanche_fin_max": "18:00"
  },
  "rejets": [
@@ -78,7 +78,11 @@
   "halloween",
   "dispositif",
   "toute l'annee",
-  "tous les jours de l'annee"
+  "tous les jours de l'annee",
+  "bal d'epoque",
+  "costume",
+  "deguis",
+  "reconstitution"
  ],
  "rejets_sauf": {
   "atelier": [
