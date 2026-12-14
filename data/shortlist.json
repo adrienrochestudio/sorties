@@ -1,12 +1,12 @@
 {
 "genere": "2026-12-14",
 "stats": {
-"rejet": 1272,
-"retenu": 1734,
-"hors_zone": 624,
-"horaire": 395,
-"hors_horizon": 119,
-"trop_cher": 136,
+"retenu": 1762,
+"hors_zone": 627,
+"horaire": 413,
+"rejet": 1300,
+"hors_horizon": 126,
+"trop_cher": 137,
 "hors_paris_semaine": 3
 },
 "buckets": [
@@ -72,20 +72,6 @@
 "u": "https://www.paris.fr/evenements/solstice-trio-en-partenariat-avec-le-cmdl-au-38riv-jazz-clu-126067"
 },
 {
-"id": "0525eddba48e",
-"t": "Jam Session Jazz au 38Riv, animée par Solène Cairoli",
-"d": "mer 16/12 22:00",
-"l": "38Riv (4e)",
-"p": "9 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 21,
-"u": "https://www.paris.fr/evenements/copie-de-jam-session-jazz-au-38riv-animee-par-solene-cairoli-80910",
-"r": "https://38riv.com/concerts?search=solene%20Cairoli&category=All"
-},
-{
 "id": "e260d57f4d8a",
 "t": "Ruthee",
 "d": "jeu 17/12 19:30",
@@ -110,6 +96,20 @@
 "sc": 16,
 "u": "https://www.paris.fr/evenements/beatrice-civaton-floraison-114178",
 "r": "https://www.billetweb.fr/jazzdedemain-b-atrice-civaton-floraison-beatrice-civaton-lea-molina-nicolas-attie-jea3"
+},
+{
+"id": "7f0e6fd571b7",
+"t": "Jam Session Jazz au 38Riv, Les jeudis du CNSMDP",
+"d": "jeu 17/12 22:00",
+"l": "38Riv (4e)",
+"p": "9 €",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 21,
+"u": "https://www.paris.fr/evenements/jam-session-jazz-au-38riv-les-jeudis-du-cnsmdp-117365",
+"r": "https://38riv.com/concerts?search=CNSMDP&category=All&easepick_start_date_max=&easepick_start_date_min=now%20-3%20hours&easepick_end_date_min=now%20-3%20hours"
 },
 {
 "id": "c094ba5b344c",
@@ -166,16 +166,17 @@
 "u": "https://75.agendaculturel.fr/concert/soriba-sakho-1.html"
 },
 {
-"id": "eb4864317ee8",
-"t": "Histoires sous le frangipanier",
-"d": "sam 19/12 09:30",
-"l": "Bibliothèque Aimé Césaire (14e)",
+"id": "646057e896df",
+"t": "Café culture à la bibliothèque Maurice Genevoix",
+"d": "sam 19/12 10:30",
+"l": "Bibliothèque Maurice Genevoix (18e)",
 "p": "gratuit",
 "th": [
-"autre"
+"litterature",
+"marche-degustation"
 ],
 "sc": 4,
-"u": "https://www.paris.fr/evenements/copie-de-histoires-sous-le-frangipanier-52678",
+"u": "https://www.paris.fr/evenements/cafe-culture-a-la-bibliotheque-maurice-genevoix-117608",
 "dec": 1
 },
 {
@@ -287,20 +288,6 @@
 "r": "https://38riv.com/concerts/noe-berne"
 },
 {
-"id": "75bc9a4113d2",
-"t": "Jam Session Funk au 38Riv, animée par Pierre Gibbe",
-"d": "mar 22/12 22:00",
-"l": "38Riv (4e)",
-"p": "9 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 13,
-"u": "https://www.paris.fr/evenements/jam-session-funk-au-38riv-animee-par-pierre-gibbe-80899",
-"r": "https://38riv.com/concerts?search=pierre%20gibbe&category=39"
-},
-{
 "id": "63d6255fdbf7",
 "t": "Pacifisme et résistance dans le cinéma muet",
 "d": "mer 23/12 > 10/02",
@@ -327,18 +314,6 @@
 "u": "https://www.paris.fr/evenements/victor-demange-trio-126568"
 },
 {
-"id": "1b21a57f85f4",
-"t": "PERSEPHONE 4TET",
-"d": "mer 23/12 20:00",
-"l": "Le Baiser Salé (1e)",
-"p": "13 €",
-"th": [
-"concert"
-],
-"sc": 16,
-"u": "https://www.paris.fr/evenements/persephone-4tet-128121"
-},
-{
 "id": "73aeefa07fa3",
 "t": "Une heure avec Frida Kahlo",
 "d": "mer 23/12 20:00",
@@ -351,6 +326,32 @@
 "sc": 9,
 "u": "https://www.paris.fr/evenements/une-heure-avec-frida-kahlo-118092",
 "r": "https://comedie-bastille-billetterie.tickandlive.com/evenement/une-heure-avec-frida-kahlo"
+},
+{
+"id": "19d6eebf3e3c",
+"t": "PERSEPHONE 4TET",
+"d": "mer 23/12 21:00",
+"l": "Le Baiser Salé (1e)",
+"p": "12 €",
+"th": [
+"concert"
+],
+"sc": 16,
+"u": "https://www.paris.fr/evenements/persephone-4tet-128122"
+},
+{
+"id": "a46f415f71d9",
+"t": "Jam Session Jazz au 38Riv, animée par Solène Cairoli",
+"d": "mer 23/12 22:00",
+"l": "38Riv (4e)",
+"p": "9 €",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 21,
+"u": "https://www.paris.fr/evenements/copie-de-jam-session-jazz-au-38riv-animee-par-solene-cairoli-80910",
+"r": "https://38riv.com/concerts?search=solene%20Cairoli&category=All"
 },
 {
 "id": "8289b3e8f152",
@@ -367,19 +368,6 @@
 "dec": 1
 },
 {
-"id": "896c07e4085d",
-"t": "JASS Session / Jam Jazz",
-"d": "ven 25/12 21:30",
-"l": "JASS CLUB PARIS (13e)",
-"p": "5 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 13,
-"u": "https://www.paris.fr/evenements/jass-session-jam-jazz-126580"
-},
-{
 "id": "5deed2417102",
 "t": "NO MESS ! THE JAMES BROWN TRIBUTE",
 "d": "sam 26/12 00:00",
@@ -391,21 +379,6 @@
 ],
 "sc": 10,
 "u": "http://www.newmorning.com/20261226-7812-no-mess-the-james-brown-tribute.html"
-},
-{
-"id": "d35b7f72becc",
-"t": "Le Festival du Merveilleux des Pavillons de Bercy",
-"d": "sam 26/12 > 03/01",
-"l": "Pavillons de Bercy - Musée des Arts Forains (12e)",
-"p": "15 €",
-"th": [
-"autre"
-],
-"sc": 0,
-"u": "https://www.paris.fr/evenements/le-festival-du-merveilleux-des-pavillons-de-bercy-127521",
-"r": "https://arts-forains.com/actualites/festival-du-merveilleux-2026",
-"dec": 1,
-"pe": 1
 },
 {
 "id": "e830dad7e21c",
@@ -433,6 +406,33 @@
 "sc": 12,
 "u": "https://www.paris.fr/evenements/le-bouquiniste-mendel-de-stefan-zweig-125255",
 "r": "https://folietheatre.com/spectacles/le-bouquiniste-mendel/"
+},
+{
+"id": "878b54315ffb",
+"t": "Jam Session Groove & Jazz / par le collectif La Gélule",
+"d": "sam 26/12 21:30",
+"l": "JASS CLUB PARIS (13e)",
+"p": "5 €",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 13,
+"u": "https://www.paris.fr/evenements/jam-session-groove-jazz-par-le-collectif-la-gelule-126760"
+},
+{
+"id": "bf814ecd9624",
+"t": "Chantons ensemble - Karaoké Chorale -",
+"d": "dim 27/12 12:30",
+"l": "Hôtel Les Rebelles (11e)",
+"p": "20 €",
+"th": [
+"theatre"
+],
+"sc": 0,
+"u": "https://www.paris.fr/evenements/chantons-ensemble-karaoke-chorale-126668",
+"r": "https://fb.me/e/9Lzmqrln8",
+"dec": 1
 },
 {
 "id": "ad23e5822cf9",
@@ -471,6 +471,20 @@
 "mode": "proche",
 "candidats": [
 {
+"id": "41c4f26a52c0",
+"t": "Jam Session Funk au 38Riv, animée par Pierre Gibbe",
+"d": "mar 29/12 22:00",
+"l": "38Riv (4e)",
+"p": "9 €",
+"th": [
+"jazz",
+"concert"
+],
+"sc": 13,
+"u": "https://www.paris.fr/evenements/jam-session-funk-au-38riv-animee-par-pierre-gibbe-80899",
+"r": "https://38riv.com/concerts?search=pierre%20gibbe&category=39"
+},
+{
 "id": "bcb76f33542c",
 "t": "LE GRAND RÉVEILLON DU NOUVEL AN",
 "d": "jeu 31/12 00:00",
@@ -482,20 +496,6 @@
 ],
 "sc": 14,
 "u": "http://www.newmorning.com/20261231-8026-le-grand-reveillon-du-nouvel-an.html"
-},
-{
-"id": "8a135837817c",
-"t": "New Year with Ellen Birath, Grandes voix du jazz au 38Riv Jazz",
-"d": "jeu 31/12 19:30",
-"l": "38Riv Jazz Club (4e)",
-"p": "45 €",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 10,
-"u": "https://www.paris.fr/evenements/new-year-with-melina-tobiana-grandes-voix-du-jazz-au-38riv-126707",
-"r": "https://38riv.com/concerts/new-year-melina-tobiana"
 },
 {
 "id": "eea95561fdde",
@@ -538,20 +538,6 @@
 "pe": 1
 },
 {
-"id": "ad986b34c16a",
-"t": "Jam Session Soul Funk ouverte à tous",
-"d": "ven 01/01 19:00",
-"l": "Tennessee Bar (5e)",
-"p": "gratuit",
-"th": [
-"jazz",
-"concert"
-],
-"sc": 6,
-"u": "https://www.paris.fr/evenements/jam-session-soul-funk-ouverte-a-tous-126451",
-"r": "https://streetjam-paris.web.app"
-},
-{
 "id": "a8db16ed37e4",
 "t": "Le temps des histoires",
 "d": "sam 02/01 09:30",
@@ -563,6 +549,19 @@
 "sc": 4,
 "u": "https://www.paris.fr/evenements/le-temps-des-histoires-118230",
 "dec": 1
+},
+{
+"id": "4843a739ee1c",
+"t": "Mario Ponce-Enrile raconte Frank Sinatra, Velours, velours",
+"d": "sam 02/01 14:00",
+"l": "38Riv Jazz Club (4e)",
+"p": "16 €",
+"th": [
+"concert"
+],
+"sc": 10,
+"u": "https://www.paris.fr/evenements/mario-ponce-enrile-raconte-frank-sinatra-velours-velours-126853",
+"r": "https://38riv.com/concerts/mario-ponce-enrile-raconte-frank-sinatra"
 },
 {
 "id": "6f6c841781aa",
@@ -588,6 +587,20 @@
 ],
 "sc": 12,
 "u": "https://www.pinaultcollection.com/fr/boursedecommerce/infos-pratiques"
+},
+{
+"id": "bad3ded33dd8",
+"t": "Chopin : Nocturnes et Polonaises. Concert commenté",
+"d": "sam 02/01 19:00",
+"l": "Studio L'Accord Parfait (18e)",
+"p": "15 €",
+"th": [
+"concert",
+"expo"
+],
+"sc": 9,
+"u": "https://www.paris.fr/evenements/chopin-nocturnes-et-polonaises-concert-commente-117895",
+"r": "https://my.weezevent.com/chopin-nocturnes-et-polonaises"
 },
 {
 "id": "885cd70f4ec0",
@@ -640,20 +653,6 @@
 "u": "https://www.paris.fr/evenements/echecs-jam-entree-a-prix-libre-129104"
 },
 {
-"id": "4cabf123ee9d",
-"t": "Plutôt crever !",
-"d": "dim 03/01 18:00",
-"l": "Théâtre Comédie Bastille (11e)",
-"p": "12.5 €",
-"th": [
-"theatre"
-],
-"sc": 7,
-"u": "https://www.paris.fr/evenements/plutot-crever-118114",
-"r": "https://comedie-bastille-billetterie.tickandlive.com/evenement/plutot-crever-les-swinging-poules",
-"dim_soir": 1
-},
-{
 "id": "26407182b085",
 "t": "Je suis Scarlett, Vivien Leigh, au-delà du mythe",
 "d": "dim 03/01 18:00",
@@ -668,17 +667,17 @@
 "dim_soir": 1
 },
 {
-"id": "198aace84230",
-"t": "Mentalisme & Esprit critique !",
+"id": "4cabf123ee9d",
+"t": "Plutôt crever !",
 "d": "dim 03/01 18:00",
-"l": "Théâtre Clavel (19e)",
-"p": "21 €",
+"l": "Théâtre Comédie Bastille (11e)",
+"p": "12.5 €",
 "th": [
 "theatre"
 ],
-"sc": 6,
-"u": "https://www.paris.fr/evenements/mentalisme-esprit-critique-126199",
-"r": "https://www.magicien-mentaliste.com/clavel",
+"sc": 7,
+"u": "https://www.paris.fr/evenements/plutot-crever-118114",
+"r": "https://comedie-bastille-billetterie.tickandlive.com/evenement/plutot-crever-les-swinging-poules",
 "dim_soir": 1
 }
 ]
@@ -690,20 +689,6 @@
 "cible": 1,
 "mode": "moyen",
 "candidats": [
-{
-"id": "c3bbfdd14238",
-"t": "Les bals de Sangnier",
-"d": "ven 08/01 13:30",
-"l": "Centre Paris Anim' Marc Sangnier (14e)",
-"p": "gratuit",
-"th": [
-"danse"
-],
-"sc": 6,
-"u": "https://www.paris.fr/evenements/the-dansant-123031",
-"r": "https://marcsangnier.aniapp.fr",
-"dec": 1
-},
 {
 "id": "b200c34d5bdc",
 "t": "«Les Parapluies de Cherbourg» en concert au 38Riv Jazz Club",
@@ -732,6 +717,19 @@
 "u": "https://75.agendaculturel.fr/concert/manuel-rocheman-trio.html"
 },
 {
+"id": "129a370e5bfc",
+"t": "Lecture de la pièce « Grand dire ou se taire ? » avec Charlotte Braquet",
+"d": "sam 09/01 15:00",
+"l": "Bibliothèque Oscar Wilde (20e)",
+"p": "gratuit",
+"th": [
+"theatre",
+"litterature"
+],
+"sc": 12,
+"u": "https://www.paris.fr/evenements/lecture-de-la-piece-grand-dire-ou-se-taire-avec-charlotte-braquet-128724"
+},
+{
 "id": "f2d48e31ae6c",
 "t": "Quand la musique se dessine : concert & rencontre",
 "d": "sam 09/01 15:30",
@@ -745,17 +743,17 @@
 "u": "https://www.paris.fr/evenements/quand-la-musique-se-dessine-concert-rencontre-129355"
 },
 {
-"id": "8c7a69c40a50",
-"t": "#LaJamDuDimanche DE MAXENCE LEROY",
-"d": "dim 10/01 19:30",
-"l": "Le Baiser Salé (1e)",
-"p": "?",
+"id": "0fedd503f1f7",
+"t": "Cirque Sham au conservatoire Darius Milhaud",
+"d": "dim 10/01 14:00",
+"l": "Conservatoire Municipal Darius Milhaud (14e)",
+"p": "gratuit",
 "th": [
-"concert"
+"cirque"
 ],
-"sc": 12,
-"u": "https://www.paris.fr/evenements/lajamdudimanche-de-maxence-leroy-114901",
-"dim_soir": 1
+"sc": 6,
+"u": "https://www.paris.fr/evenements/cirque-sham-au-conservatoire-darius-milhaud-128814",
+"dec": 1
 }
 ]
 },
@@ -780,16 +778,18 @@
 "u": "https://www.paris.fr/evenements/jazz-master-class-romain-pilon-et-concert-129382"
 },
 {
-"id": "e4b21715bebf",
-"t": "Soirée Jeu de rôle",
-"d": "sam 16/01 17:00",
-"l": "Médiathèque Françoise Sagan (10e)",
+"id": "a541ecece7d2",
+"t": "Café littéraire - \"Club des Couronnes\"",
+"d": "sam 16/01 14:30",
+"l": "Bibliothèque Naguib Mahfouz (20e)",
 "p": "gratuit",
 "th": [
-"autre"
+"techno",
+"litterature"
 ],
 "sc": 4,
-"u": "https://www.paris.fr/evenements/soiree-jeu-de-role-128865",
+"u": "https://www.paris.fr/evenements/cafe-litteraire-club-des-couronnes-125591",
+"r": "bibliotheque.naguib-mahfouz@paris.fr",
 "dec": 1
 },
 {
@@ -967,16 +967,16 @@
 "u": "https://www.paris.fr/evenements/shankara-tamil-nadu-danse-d-inde-du-sud-128127"
 },
 {
-"id": "4352d5cd2519",
+"id": "5ff02917524f",
 "t": "Blackmany Experience ‘Reborn’ Live",
-"d": "sam 30/01 20:30",
+"d": "sam 30/01 18:30",
 "l": "JASS CLUB PARIS (13e)",
 "p": "10 €",
 "th": [
 "concert"
 ],
 "sc": 15,
-"u": "https://www.paris.fr/evenements/blackmany-experience-reborn-live-129160"
+"u": "https://www.paris.fr/evenements/blackmany-experience-reborn-live-129161"
 }
 ]
 },
@@ -988,9 +988,9 @@
 "mode": "anticiper",
 "candidats": [
 {
-"id": "1f962b2263ac",
-"t": "TIGRANE KAZAZIAN",
-"d": "dim 07/02 00:00",
+"id": "888de89d7528",
+"t": "FRANCK MONBAYLET",
+"d": "mer 03/02 00:00",
 "l": "New Morning (10e)",
 "p": "?",
 "th": [
@@ -998,7 +998,7 @@
 "concert"
 ],
 "sc": 14,
-"u": "http://www.newmorning.com/20270207-8032-tigrane-kazazian.html"
+"u": "http://www.newmorning.com/20270203-8068-franck-monbaylet.html"
 },
 {
 "id": "e8cf6931ed35",
