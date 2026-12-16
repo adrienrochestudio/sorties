@@ -1,12 +1,12 @@
 {
 "genere": "2026-12-16",
 "stats": {
-"rejet": 1298,
-"retenu": 1908,
-"horaire": 411,
-"trop_cher": 134,
-"hors_zone": 616,
-"hors_horizon": 122,
+"retenu": 1932,
+"horaire": 424,
+"rejet": 1323,
+"hors_zone": 638,
+"trop_cher": 133,
+"hors_horizon": 129,
 "hors_paris_semaine": 2
 },
 "buckets": [
@@ -140,6 +140,19 @@
 "u": "https://75.agendaculturel.fr/concert/soriba-sakho-1.html"
 },
 {
+"id": "3821380596df",
+"t": "Devenez bénévole pour le jardin partagé « Le petit Paradis »",
+"d": "sam 19/12 13:00",
+"l": "Jardin partagé \"Le petit Paradis\" (10e)",
+"p": "gratuit",
+"th": [
+"autre"
+],
+"sc": 4,
+"u": "https://www.paris.fr/evenements/je-deviens-benevole-pour-le-jardin-partage-le-petit-paradis-un-jardin-collectif-du-10eme-124614",
+"dec": 1
+},
+{
 "id": "4444705b313d",
 "t": "Le spectacle « Fanfare » au Cirque Électrique",
 "d": "sam 19/12 14:00",
@@ -152,20 +165,6 @@
 "sc": 5,
 "u": "https://www.paris.fr/evenements/le-spectacle-fanfare-au-cirque-electrique-112986",
 "r": "https://cirqueelectrique.placeminute.com/event/jeune-public-enfants/fanfare-experience-electrique,46918.html?_locale=fr",
-"dec": 1
-},
-{
-"id": "30677682ea04",
-"t": "Soirée Bingo d'hiver",
-"d": "sam 19/12 17:00",
-"l": "Bibliothèque Assia Djebar (20e)",
-"p": "gratuit",
-"th": [
-"autre"
-],
-"sc": 4,
-"u": "https://www.paris.fr/evenements/soiree-bingo-d-hiver-127675",
-"r": "https://www.paris.fr/lieux/bibliotheque-assia-djebar-19114",
 "dec": 1
 },
 {
@@ -226,16 +225,16 @@
 "pe": 1
 },
 {
-"id": "1b21a57f85f4",
+"id": "19d6eebf3e3c",
 "t": "PERSEPHONE 4TET",
-"d": "mer 23/12 20:00",
+"d": "mer 23/12 21:00",
 "l": "Le Baiser Salé (1e)",
-"p": "13 €",
+"p": "12 €",
 "th": [
 "concert"
 ],
 "sc": 16,
-"u": "https://www.paris.fr/evenements/persephone-4tet-128121"
+"u": "https://www.paris.fr/evenements/persephone-4tet-128122"
 }
 ]
 },
@@ -272,21 +271,6 @@
 ],
 "sc": 10,
 "u": "http://www.newmorning.com/20261226-7812-no-mess-the-james-brown-tribute.html"
-},
-{
-"id": "d35b7f72becc",
-"t": "Décrochez des entrées pour le Festival du Merveilleux des Pavillons de Bercy",
-"d": "sam 26/12 > 03/01",
-"l": "Pavillons de Bercy - Musée des Arts Forains (12e)",
-"p": "15 €",
-"th": [
-"autre"
-],
-"sc": 0,
-"u": "https://www.paris.fr/evenements/le-festival-du-merveilleux-des-pavillons-de-bercy-127521",
-"r": "https://arts-forains.com/actualites/festival-du-merveilleux-2026",
-"dec": 1,
-"pe": 1
 },
 {
 "id": "cc7090937cb5",
@@ -351,6 +335,20 @@
 "sc": 12,
 "u": "https://www.paris.fr/evenements/le-bouquiniste-mendel-de-stefan-zweig-125255",
 "r": "https://folietheatre.com/spectacles/le-bouquiniste-mendel/"
+},
+{
+"id": "bf814ecd9624",
+"t": "Chantons ensemble - Karaoké Chorale -",
+"d": "dim 27/12 12:30",
+"l": "Hôtel Les Rebelles (11e)",
+"p": "20 €",
+"th": [
+"theatre"
+],
+"sc": 0,
+"u": "https://www.paris.fr/evenements/chantons-ensemble-karaoke-chorale-126668",
+"r": "https://fb.me/e/9Lzmqrln8",
+"dec": 1
 },
 {
 "id": "ad23e5822cf9",
@@ -748,17 +746,17 @@
 "u": "https://75.agendaculturel.fr/concert/manuel-rocheman-trio.html"
 },
 {
-"id": "d72371d16d63",
-"t": "Trois nocturnes exceptionnelles à la Bourse de Commerce - Pinault Collection",
-"d": "sam 09/01 18:00",
-"l": "Bourse de commerce - Pinault Collection (1e)",
-"p": "10 €",
+"id": "f2d48e31ae6c",
+"t": "Quand la musique se dessine : concert & rencontre",
+"d": "sam 09/01 15:30",
+"l": "Médiathèque Hélène Berr (12e)",
+"p": "gratuit",
 "th": [
-"expo"
+"concert",
+"talk"
 ],
 "sc": 14,
-"u": "https://www.paris.fr/evenements/trois-nocturnes-exceptionnelles-a-la-bourse-de-commerce-pinault-collection-129435",
-"r": "https://billetterie.pinaultcollection.com/selection/timeslotpass?productId=10229955490476&gtmStepTracking=true"
+"u": "https://www.paris.fr/evenements/quand-la-musique-se-dessine-concert-rencontre-129355"
 }
 ]
 },
@@ -783,16 +781,18 @@
 "u": "https://www.paris.fr/evenements/jazz-master-class-romain-pilon-et-concert-129382"
 },
 {
-"id": "cb7b94f21a27",
-"t": "Graine de livres",
-"d": "sam 16/01 09:30",
-"l": "Bibliothèque Maurice Genevoix (18e)",
+"id": "a541ecece7d2",
+"t": "Café littéraire - \"Club des Couronnes\"",
+"d": "sam 16/01 14:30",
+"l": "Bibliothèque Naguib Mahfouz (20e)",
 "p": "gratuit",
 "th": [
+"techno",
 "litterature"
 ],
 "sc": 4,
-"u": "https://www.paris.fr/evenements/graine-de-livres-bebes-117634",
+"u": "https://www.paris.fr/evenements/cafe-litteraire-club-des-couronnes-125591",
+"r": "bibliotheque.naguib-mahfouz@paris.fr",
 "dec": 1
 },
 {
@@ -945,18 +945,6 @@
 "u": "https://www.paris.fr/evenements/shankara-tamil-nadu-danse-d-inde-du-sud-128127"
 },
 {
-"id": "5ff02917524f",
-"t": "Blackmany Experience ‘Reborn’ Live",
-"d": "sam 30/01 18:30",
-"l": "JASS CLUB PARIS (13e)",
-"p": "10 €",
-"th": [
-"concert"
-],
-"sc": 15,
-"u": "https://www.paris.fr/evenements/blackmany-experience-reborn-live-129161"
-},
-{
 "id": "aedfd5cf9384",
 "t": "GARETH DONKIN - [Scène Londonienne]",
 "d": "sam 30/01 20:00",
@@ -968,6 +956,18 @@
 "sc": 16,
 "u": "https://www.paris.fr/evenements/gareth-donkin-scene-londonienne-129510",
 "r": "https://www.billetweb.fr/gareth-donkin-scene-londonienne-gareth-donkin-maxence-leroy-piano-vincent-tortiller-tba"
+},
+{
+"id": "4352d5cd2519",
+"t": "Blackmany Experience ‘Reborn’ Live",
+"d": "sam 30/01 20:30",
+"l": "JASS CLUB PARIS (13e)",
+"p": "10 €",
+"th": [
+"concert"
+],
+"sc": 15,
+"u": "https://www.paris.fr/evenements/blackmany-experience-reborn-live-129160"
 },
 {
 "id": "dedf8b4e4b4f",
